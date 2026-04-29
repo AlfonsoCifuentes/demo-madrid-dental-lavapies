@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centro Dental Lavapiés - Nueva Experiencia Digital</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .mobile-first-container { max-width: 480px; margin: 0 auto; background: #fff; min-height: 100vh; position: relative; }
+    </style>
+</head>
+<body class="bg-gray-100">
+    <div class="mobile-first-container shadow-2xl">
+        <!-- Header -->
+        <header class="p-4 flex justify-between items-center border-b">
+            <div class="font-bold text-blue-600 text-xl">CDL</div>
+            <button class="bg-blue-600 text-white px-4 py-2 rounded-lg text-sm font-semibold">Cita Online</button>
+        </header>
+
+        <!-- Hero Section (Business-First: Trust & Direct Action) -->
+        <section class="p-6 bg-blue-50">
+            <h1 class="text-2xl font-bold text-gray-800 leading-tight">Tu sonrisa en el corazón de Lavapiés</h1>
+            <p class="mt-2 text-gray-600">Cuidado dental avanzado, humano y cercano. Ahora con gestión de citas 24/7.</p>
+            <div class="mt-6">
+                <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&q=80&w=800" alt="Clinica Dental" class="rounded-xl shadow-md">
+            </div>
+        </section>
+
+        <!-- Key Services -->
+        <section class="p-6">
+            <h2 class="text-lg font-bold mb-4">Nuestros Servicios</h2>
+            <div class="grid grid-cols-2 gap-4">
+                <div class="p-4 border rounded-xl text-center">
+                    <div class="text-2xl mb-2"><span>[Icono Dental]</span></div>
+                    <div class="text-xs font-semibold">Implantes</div>
+                </div>
+                <div class="p-4 border rounded-xl text-center">
+                    <div class="text-2xl mb-2"><span>[Icono Estética]</span></div>
+                    <div class="text-xs font-semibold">Estética</div>
+                </div>
+                <div class="p-4 border rounded-xl text-center">
+                    <div class="text-2xl mb-2"><span>[Icono Dental]</span></div>
+                    <div class="text-xs font-semibold">Ortodoncia</div>
+                </div>
+                <div class="p-2 border rounded-xl text-center flex flex-col justify-center">
+                    <div class="text-xs text-blue-600 font-bold">Ver más</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Social Proof (Business-First) -->
+        <section class="p-6 bg-gray-50">
+            <div class="flex items-center gap-2 mb-2">
+                <span class="text-yellow-400"></span>
+                <span class="font-bold">4.8/5</span>
+            </div>
+            <p class="italic text-gray-600 text-sm">"Excelente trato y profesionalidad en el barrio. Recomendado 100%."</p>
+        </section>
+
+        <!-- Floating Action Button (Mobile-First) -->
+        <div class="fixed bottom-6 left-1/2 -translate-x-1/2 w-[430px] px-6">
+            <button class="w-full bg-green-500 text-white py-4 rounded-full font-bold shadow-lg flex justify-center items-center gap-2">
+                <span><span>[WhatsApp]</span></span> WhatsApp Directo
+            </button>
+        </div>
+    </div>
+</body>
+</html>
